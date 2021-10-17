@@ -1,7 +1,7 @@
 Welcome to the wiki!
 
 ## Quick Start
-Get pressed buttons.
+Print a list of all the buttons pressed on the gamepad.
 ```python
 from gamepad import gamepad
 
