@@ -1,1 +1,1 @@
-Welcome to the gamepad wiki!
+## Welcome to the wiki!
