@@ -8,18 +8,6 @@ gamepad.leftJoystickReleaseCallback()
 gamepad.rightJoystickPressCallback()
 gamepad.rightJoystickReleaseCallback()
 ```
-## Triggers
-![Triggers](https://media.discordapp.net/attachments/899333770975543326/899334735636103248/unknown.png)
-```cs
-gamepad.L1PressCallback()
-gamepad.L1ReleaseCallback()
-gamepad.R1PressCallback()
-gamepad.R1ReleaseCallback()
-gamepad.R2PressCallback()
-gamepad.R2ReleaseCallback()
-gamepad.L2PressCallback()
-gamepad.L2ReleaseCallback()
-```
 ## Buttons
 ![Buttons](https://cdn.discordapp.com/attachments/899333770975543326/899335244300296212/unknown.png)
 ```python
@@ -51,4 +39,16 @@ gamepad.selectPressCallback()
 gamepad.selectReleaseCallback()
 gamepad.startPressCallback()
 gamepad.startReleaseCallback()
+```
+## Triggers
+![Triggers](https://media.discordapp.net/attachments/899333770975543326/899334735636103248/unknown.png)
+```cs
+gamepad.L1PressCallback()
+gamepad.L1ReleaseCallback()
+gamepad.R1PressCallback()
+gamepad.R1ReleaseCallback()
+gamepad.R2PressCallback()
+gamepad.R2ReleaseCallback()
+gamepad.L2PressCallback()
+gamepad.L2ReleaseCallback()
 ```
